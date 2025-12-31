@@ -62,7 +62,7 @@ export default function TrackBooking() {
       <section id="contact" className="contact">
         <div className="container" data-aos="fade-up">
           <div className="row mt-5">
-            <div className="col-lg-12 mx-auto mt-5 mt-lg-0">
+            <div className="col-lg-12 mx-auto mt-5 mt-lg-0 table-responsive">
               <table class="table">
                 <thead>
                   <tr>
